@@ -1,0 +1,75 @@
+{
+  "valid_todo": {
+    "title": "Test Todo Item for API Testing",
+    "completed": false,
+    "userId": 1
+  },
+  "completed_todo": {
+    "title": "Completed Test Task",
+    "completed": true,
+    "userId": 1
+  },
+  "minimal_todo": {
+    "title": "Basic Task",
+    "completed": false,
+    "userId": 1
+  },
+  "long_title_todo": {
+    "title": "Very Long Todo Item Title That Contains Multiple Words And Should Test The API's Ability To Handle Extended Task Descriptions Without Issues Or Truncation",
+    "completed": false,
+    "userId": 2
+  },
+  "special_chars_todo": {
+    "title": "Todo with Special Characters: !@#$%^&*()_+{}|:<>?[]\\;'\"./~`",
+    "completed": false,
+    "userId": 3
+  },
+  "unicode_todo": {
+    "title": "Unicode Todo 待办事项测试 タスクテスト Задача тест ✅📝📋",
+    "completed": false,
+    "userId": 1
+  },
+  "update_data": {
+    "title": "Updated Todo Item",
+    "completed": true,
+    "userId": 1
+  },
+  "patch_data": {
+    "completed": true
+  },
+  "urgent_todo": {
+    "title": "URGENT: Critical task that needs immediate attention",
+    "completed": false,
+    "userId": 1
+  },
+  "routine_todo": {
+    "title": "Daily routine maintenance task",
+    "completed": false,
+    "userId": 2
+  },
+  "project_todo": {
+    "title": "Complete API testing project documentation",
+    "completed": false,
+    "userId": 3
+  },
+  "personal_todo": {
+    "title": "Personal reminder for weekend activities",
+    "completed": false,
+    "userId": 1
+  },
+  "work_todo": {
+    "title": "Prepare quarterly business review presentation",
+    "completed": false,
+    "userId": 2
+  },
+  "shopping_todo": {
+    "title": "Buy groceries and household items",
+    "completed": false,
+    "userId": 1
+  },
+  "invalid_user_todo": {
+    "title": "Todo for Invalid User",
+    "completed": false,
+    "userId": 99999
+  }
+}

@@ -3,9 +3,6 @@
 import logging
 from typing import Any, Dict, Optional, Union
 from playwright.sync_api import APIRequestContext, APIResponse, Playwright, sync_playwright
-from pydantic import BaseModel
-
-from ..config.settings import api_settings
 
 
 logger = logging.getLogger(__name__)
@@ -51,27 +48,14 @@ class APIResponseWrapper:
     def text(self) -> str:
         """Get response text."""
         return self._response.text()
-    
-    def validate_model(self, model_class: BaseModel) -> BaseModel:
-        """Validate response against Pydantic model."""
-        try:
-            json_data = self.json()
-            if isinstance(json_data, list):
-                # Handle list responses
-                return [model_class(**item) for item in json_data]
-            else:
-                return model_class(**json_data)
-        except Exception as e:
-            logger.error(f"Model validation failed: {e}")
-            raise
 
 
 class BaseAPIClient:
     """Base class for API clients."""
     
     def __init__(self, base_url: Optional[str] = None, timeout: Optional[int] = None):
-        self.base_url = base_url or api_settings.base_url
-        self.timeout = timeout or api_settings.timeout
+        self.base_url = base_url or "https://jsonplaceholder.typicode.com"
+        self.timeout = timeout or 30000
         self._playwright: Optional[Playwright] = None
         self._context: Optional[APIRequestContext] = None
         
@@ -113,50 +97,25 @@ class BaseAPIClient:
     
     def get(self, endpoint: str, **kwargs) -> APIResponseWrapper:
         """Make GET request."""
-        url = f"{self.base_url.rstrip('/')}/{endpoint.lstrip('/')}"
-        logger.debug(f"GET {url}")
-        
         response = self.context.get(endpoint, **kwargs)
-        logger.debug(f"Response: {response.status} {response.status_text}")
-        
         return APIResponseWrapper(response)
     
     def post(self, endpoint: str, **kwargs) -> APIResponseWrapper:
         """Make POST request."""
-        url = f"{self.base_url.rstrip('/')}/{endpoint.lstrip('/')}"
-        logger.debug(f"POST {url}")
-        
         response = self.context.post(endpoint, **kwargs)
-        logger.debug(f"Response: {response.status} {response.status_text}")
-        
         return APIResponseWrapper(response)
     
     def put(self, endpoint: str, **kwargs) -> APIResponseWrapper:
         """Make PUT request."""
-        url = f"{self.base_url.rstrip('/')}/{endpoint.lstrip('/')}"
-        logger.debug(f"PUT {url}")
-        
         response = self.context.put(endpoint, **kwargs)
-        logger.debug(f"Response: {response.status} {response.status_text}")
-        
         return APIResponseWrapper(response)
     
     def patch(self, endpoint: str, **kwargs) -> APIResponseWrapper:
         """Make PATCH request."""
-        url = f"{self.base_url.rstrip('/')}/{endpoint.lstrip('/')}"
-        logger.debug(f"PATCH {url}")
-        
         response = self.context.patch(endpoint, **kwargs)
-        logger.debug(f"Response: {response.status} {response.status_text}")
-        
         return APIResponseWrapper(response)
     
     def delete(self, endpoint: str, **kwargs) -> APIResponseWrapper:
         """Make DELETE request."""
-        url = f"{self.base_url.rstrip('/')}/{endpoint.lstrip('/')}"
-        logger.debug(f"DELETE {url}")
-        
         response = self.context.delete(endpoint, **kwargs)
-        logger.debug(f"Response: {response.status} {response.status_text}")
-        
         return APIResponseWrapper(response)

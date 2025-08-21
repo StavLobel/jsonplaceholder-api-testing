@@ -1,0 +1,80 @@
+{
+  "valid_user": {
+    "name": "Test User for API Testing",
+    "username": "testuser_api",
+    "email": "testuser@example.com",
+    "phone": "1-555-123-4567",
+    "website": "https://testuser.example.com",
+    "address": {
+      "street": "123 Test Street",
+      "suite": "Apt. 456",
+      "city": "Test City",
+      "zipcode": "12345-6789",
+      "geo": {
+        "lat": "40.7128",
+        "lng": "-74.0060"
+      }
+    },
+    "company": {
+      "name": "Test Company Inc.",
+      "catchPhrase": "Testing is our business",
+      "bs": "provide comprehensive testing solutions"
+    }
+  },
+  "minimal_user": {
+    "name": "Minimal User",
+    "username": "minuser",
+    "email": "min@test.com"
+  },
+  "international_user": {
+    "name": "Jean-Claude Van Damme",
+    "username": "jcvd_international",
+    "email": "jcvd@international.be",
+    "phone": "+32-2-123-4567",
+    "website": "https://international-user.be"
+  },
+  "unicode_user": {
+    "name": "测试用户 テストユーザー Тестовый пользователь",
+    "username": "unicode_user_测试",
+    "email": "unicode@测试.example",
+    "phone": "国际电话-123-456",
+    "website": "https://unicode-测试.example.com"
+  },
+  "update_data": {
+    "name": "Updated User Name",
+    "username": "updated_username",
+    "email": "updated@example.com",
+    "phone": "1-555-999-8888",
+    "website": "https://updated-user.example.com"
+  },
+  "patch_data": {
+    "name": "Patched User Name Only"
+  },
+  "corporate_user": {
+    "name": "Corporate Test User",
+    "username": "corp_user",
+    "email": "corporate.user@bigcompany.com",
+    "phone": "1-800-CORPORATE",
+    "website": "https://corporate.bigcompany.com",
+    "address": {
+      "street": "999 Corporate Blvd",
+      "suite": "Executive Floor",
+      "city": "Business City",
+      "zipcode": "99999-0001",
+      "geo": {
+        "lat": "37.7749",
+        "lng": "-122.4194"
+      }
+    },
+    "company": {
+      "name": "Global Enterprises LLC",
+      "catchPhrase": "Synergizing global solutions",
+      "bs": "leverage scalable e-business platforms"
+    }
+  },
+  "invalid_email_user": {
+    "name": "Invalid Email User",
+    "username": "invalid_email",
+    "email": "this-is-not-a-valid-email-format"
+  }
+}

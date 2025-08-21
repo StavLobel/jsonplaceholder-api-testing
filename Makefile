@@ -18,8 +18,12 @@ WHITE := \033[0;37m
 NC := \033[0m # No Color
 
 # Variables
-PYTHON := python3
-PIP := pip
+VENV_DIR := .venv
+VENV_BIN := $(VENV_DIR)/bin
+PYTHON := $(VENV_BIN)/python
+PIP := $(VENV_BIN)/pip
+PYTEST := $(VENV_BIN)/pytest
+PLAYWRIGHT := $(VENV_BIN)/playwright
 DOCKER_IMAGE := jsonplaceholder-api-tests
 CONTAINER_NAME := jsonplaceholder-api-tests
 MOCK_CONTAINER := jsonplaceholder-mock

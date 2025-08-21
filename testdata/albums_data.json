@@ -1,0 +1,49 @@
+{
+  "valid_album": {
+    "title": "Test Album for API Testing",
+    "userId": 1
+  },
+  "minimal_album": {
+    "title": "Minimal Album",
+    "userId": 1
+  },
+  "long_title_album": {
+    "title": "Very Long Album Title That Contains Multiple Words And Should Test The API's Ability To Handle Extended Album Names Without Issues Or Truncation Problems",
+    "userId": 2
+  },
+  "special_chars_album": {
+    "title": "Album with Special Characters: !@#$%^&*()_+{}|:<>?[]\\;'\"./~`",
+    "userId": 3
+  },
+  "unicode_album": {
+    "title": "Unicode Album 相册测试 アルバムテスト Альбом тест 📸🎵🎨",
+    "userId": 1
+  },
+  "update_data": {
+    "title": "Updated Album Title",
+    "userId": 1
+  },
+  "patch_data": {
+    "title": "Patched Album Title Only"
+  },
+  "personal_album": {
+    "title": "Personal Memories Collection",
+    "userId": 2
+  },
+  "professional_album": {
+    "title": "Professional Photography Portfolio",
+    "userId": 3
+  },
+  "travel_album": {
+    "title": "World Travel Adventures 2024",
+    "userId": 1
+  },
+  "family_album": {
+    "title": "Family Gatherings & Celebrations",
+    "userId": 2
+  },
+  "invalid_user_album": {
+    "title": "Album for Invalid User",
+    "userId": 99999
+  }
+}

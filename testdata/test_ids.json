@@ -1,0 +1,25 @@
+{
+  "valid_ids": {
+    "posts": [1, 2, 3, 5, 10, 25, 50],
+    "comments": [1, 2, 3, 5, 10, 25, 50],
+    "users": [1, 2, 3, 4, 5, 8, 10],
+    "albums": [1, 2, 3, 5, 10, 20, 30],
+    "photos": [1, 2, 3, 5, 10, 25, 50],
+    "todos": [1, 2, 3, 5, 10, 25, 50]
+  },
+  "invalid_ids": {
+    "negative": [-1, -5, -100],
+    "zero": [0],
+    "non_existent": [999999, 888888, 777777],
+    "large_numbers": [1000000, 9999999]
+  },
+  "edge_case_ids": {
+    "boundary_high": [100, 200, 500],
+    "boundary_low": [1, 2],
+    "random_valid": [13, 27, 42, 67, 89]
+  },
+  "stress_test_ids": {
+    "multiple_requests": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+    "concurrent_test": [1, 5, 10, 15, 20]
+  }
+}

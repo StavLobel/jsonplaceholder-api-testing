@@ -1,0 +1,77 @@
+{
+  "valid_photo": {
+    "title": "Test Photo for API Testing",
+    "url": "https://via.placeholder.com/600/test-photo",
+    "thumbnailUrl": "https://via.placeholder.com/150/test-photo",
+    "albumId": 1
+  },
+  "minimal_photo": {
+    "title": "Basic Photo",
+    "url": "https://via.placeholder.com/600/basic",
+    "thumbnailUrl": "https://via.placeholder.com/150/basic",
+    "albumId": 1
+  },
+  "high_res_photo": {
+    "title": "High Resolution Test Photo",
+    "url": "https://via.placeholder.com/1920x1080/high-res",
+    "thumbnailUrl": "https://via.placeholder.com/300x200/high-res-thumb",
+    "albumId": 2
+  },
+  "long_title_photo": {
+    "title": "Very Long Photo Title That Contains Multiple Descriptive Words And Should Test The API's Ability To Handle Extended Photo Names Without Issues",
+    "url": "https://via.placeholder.com/600/long-title-test",
+    "thumbnailUrl": "https://via.placeholder.com/150/long-title-thumb",
+    "albumId": 1
+  },
+  "special_chars_photo": {
+    "title": "Photo with Special Characters: !@#$%^&*()_+{}|:<>?[]\\;'\"./~`",
+    "url": "https://via.placeholder.com/600/special-chars",
+    "thumbnailUrl": "https://via.placeholder.com/150/special-chars-thumb",
+    "albumId": 3
+  },
+  "unicode_photo": {
+    "title": "Unicode Photo 照片测试 写真テスト Фото тест 📷🌅🎨",
+    "url": "https://via.placeholder.com/600/unicode-test",
+    "thumbnailUrl": "https://via.placeholder.com/150/unicode-thumb",
+    "albumId": 1
+  },
+  "update_data": {
+    "title": "Updated Photo Title",
+    "url": "https://via.placeholder.com/600/updated-photo",
+    "thumbnailUrl": "https://via.placeholder.com/150/updated-thumb",
+    "albumId": 1
+  },
+  "patch_data": {
+    "title": "Patched Photo Title Only"
+  },
+  "landscape_photo": {
+    "title": "Beautiful Landscape Photography",
+    "url": "https://via.placeholder.com/1200x600/landscape",
+    "thumbnailUrl": "https://via.placeholder.com/200x100/landscape-thumb",
+    "albumId": 2
+  },
+  "portrait_photo": {
+    "title": "Professional Portrait Shot",
+    "url": "https://via.placeholder.com/600x800/portrait",
+    "thumbnailUrl": "https://via.placeholder.com/150x200/portrait-thumb",
+    "albumId": 3
+  },
+  "square_photo": {
+    "title": "Perfect Square Composition",
+    "url": "https://via.placeholder.com/600x600/square",
+    "thumbnailUrl": "https://via.placeholder.com/150x150/square-thumb",
+    "albumId": 1
+  },
+  "invalid_album_photo": {
+    "title": "Photo for Invalid Album",
+    "url": "https://via.placeholder.com/600/invalid-album",
+    "thumbnailUrl": "https://via.placeholder.com/150/invalid-thumb",
+    "albumId": 99999
+  },
+  "different_format_urls": {
+    "title": "Photo with Different URL Formats",
+    "url": "https://example.com/photos/test.jpg",
+    "thumbnailUrl": "https://cdn.example.com/thumbs/test_thumb.png",
+    "albumId": 1
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "valid_comment": {
+    "name": "Test Comment for API Testing",
+    "email": "test.user@example.com",
+    "body": "This is a comprehensive test comment that validates the comments API endpoints. It includes proper email format and meaningful content.",
+    "postId": 1
+  },
+  "minimal_comment": {
+    "name": "Short Comment",
+    "email": "user@test.com",
+    "body": "Brief comment",
+    "postId": 1
+  },
+  "long_comment": {
+    "name": "Very Detailed Comment With Multiple Words And Extended Length For Testing API Limits",
+    "email": "detailed.tester@example.org",
+    "body": "This is an extensively detailed comment that serves to test the API's capability to handle longer comment bodies. It includes multiple sentences, proper grammar, and various punctuation marks to ensure comprehensive validation of the comments endpoint functionality. The comment should help identify any potential issues with text length limits or encoding problems.",
+    "postId": 2
+  },
+  "special_email_comment": {
+    "name": "Special Email Format Test",
+    "email": "test+special.email-123@sub.domain.example.co.uk",
+    "body": "Testing comment with complex email format including plus signs, dots, and subdomains.",
+    "postId": 1
+  },
+  "unicode_comment": {
+    "name": "Unicode Test Comment 评论测试",
+    "email": "unicode.test@例え.テスト",
+    "body": "Testing unicode in comments: 这是一个测试评论 これはテストコメントです Это тестовый комментарий 🎭🎨🎪",
+    "postId": 1
+  },
+  "update_data": {
+    "name": "Updated Comment Name",
+    "email": "updated.email@example.com",
+    "body": "This comment has been updated for testing PUT requests.",
+    "postId": 1
+  },
+  "patch_data": {
+    "name": "Patched Comment Name Only"
+  },
+  "invalid_email_comment": {
+    "name": "Invalid Email Test",
+    "email": "not-a-valid-email",
+    "body": "Testing comment with invalid email format.",
+    "postId": 1
+  },
+  "invalid_post_comment": {
+    "name": "Comment for Invalid Post",
+    "email": "test@example.com",
+    "body": "This comment references a non-existent post.",
+    "postId": 99999
+  }
+}

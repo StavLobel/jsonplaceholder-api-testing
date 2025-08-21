@@ -1,0 +1,40 @@
+{
+  "valid_post": {
+    "title": "Test Post Title for API Testing",
+    "body": "This is a comprehensive test post body that contains meaningful content for testing the JSONPlaceholder API endpoints. It includes various characters and sufficient length to validate proper data handling.",
+    "userId": 1
+  },
+  "minimal_post": {
+    "title": "Minimal Test Post",
+    "body": "Short content",
+    "userId": 1
+  },
+  "long_post": {
+    "title": "Very Long Test Post Title That Contains Multiple Words And Should Test The API's Ability To Handle Longer Titles Without Issues",
+    "body": "This is an extremely long post body that is designed to test the API's ability to handle large amounts of text content. It contains multiple sentences, various punctuation marks, and should help validate that the API can properly process and return longer text fields without truncation or encoding issues. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "userId": 2
+  },
+  "special_chars_post": {
+    "title": "Post with Special Characters: !@#$%^&*()_+{}|:<>?[]\\;'\"./~`",
+    "body": "Testing special characters in body: àáâãäåæçèéêëìíîïðñòóôõöøùúûüýþÿ and symbols: ±²³´µ¶·¸¹º»¼½¾¿",
+    "userId": 3
+  },
+  "update_data": {
+    "title": "Updated Post Title",
+    "body": "This post has been updated with new content for testing PUT requests.",
+    "userId": 1
+  },
+  "patch_data": {
+    "title": "Patched Title Only"
+  },
+  "invalid_user_post": {
+    "title": "Post with Invalid User",
+    "body": "This post has an invalid userId to test error handling.",
+    "userId": 99999
+  },
+  "unicode_post": {
+    "title": "Unicode Test Post 测试 テスト тест",
+    "body": "Testing unicode content: 你好世界 こんにちは世界 Привет мир 🌍🚀✨💡🎉",
+    "userId": 1
+  }
+}
